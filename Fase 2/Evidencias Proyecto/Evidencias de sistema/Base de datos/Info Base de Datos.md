@@ -1,5 +1,11 @@
 # Caracteristicas de la Base de Datos
 
+## Creacion de la Base de datos
+> La generacion de la base de datos se realiza mediante migraciones de django esta migracion lo que realiza es crear y trasladar la informacion al motor de PosgreSQL el cual generara la base de datos como tal, esto realizandose con siguiente el comando: 
+>> `docker compose up --build`
+
+> luego de esto se corre el comando `python manage.py poblar_db` para poblar la base de datos con datos de prueba y registrar asi los clinicos
+
 ##  Columnas
 
 > ###     Identity Columns    (https://www.postgresql.org/docs/18/ddl-identity-columns.html)
